@@ -1,0 +1,16 @@
+# Compilados y temporales
+*.o
+*.elf
+*.hex
+*.bin
+build/
+test/*.out
+/test/test_pmv
+/test/sim/sim
+# Documentación generada por Doxygen
+docs/doxygen/
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
